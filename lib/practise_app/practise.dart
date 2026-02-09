@@ -9,7 +9,13 @@ class Practise extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: MobileScreen(),
+      home: LayoutBuilder(builder: (context , constraints){
+        if (constraints.maxWidth < 600) {
+          return MobileScreen();
+        }else {
+          return WebScreen();
+        }
+      }),
     );
   }
 }
