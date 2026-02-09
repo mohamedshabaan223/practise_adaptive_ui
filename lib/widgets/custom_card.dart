@@ -6,18 +6,20 @@ class CustomCard extends StatelessWidget {
     super.key,
     required this.icon,
     required this.title,
-    required this.label,
+    required this.label, required this.width, required this.height,
   });
   final IconData icon;
   final String title;
   final String label;
+  final double width;
+  final double height;
 
   @override
   Widget build(BuildContext context) {
     Size size = MediaQuery.of(context).size;
     return Container(
-      width: size.width*.85,
-      height: size.height*.2,
+      width: width,
+      height: height,
       padding: EdgeInsets.symmetric(horizontal: 20, vertical: 16),
       decoration: BoxDecoration(
         color: AppColors.white,

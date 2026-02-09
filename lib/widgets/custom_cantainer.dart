@@ -7,13 +7,14 @@ class CustomCantainer extends StatelessWidget {
     this.icon = false,
     required this.containerColor,
     required this.label,
-    required this.iconData, required this.iconAndLabel,
+    required this.iconData, required this.iconAndLabel, 
   });
   final bool icon;
   final Color containerColor;
   final String label;
   final IconData iconData;
   final Color iconAndLabel;
+  
 
   @override
   Widget build(BuildContext context) {
@@ -37,7 +38,7 @@ class CustomCantainer extends StatelessWidget {
               color: iconAndLabel,
             ),
           ),
-          SizedBox(width: size.width * 0.02),
+          SizedBox(width: icon? size.width* 0.02 : size.width*0.0),
           icon ? Icon(iconData, color: iconAndLabel) : Container(),
         ],
       ),

@@ -58,6 +58,8 @@ class MobileScreen extends StatelessWidget {
               ),
               SizedBox(height: size.height * 0.02),
               CustomCard(
+                width: size.width * .85,
+                height: size.height * .2,
                 icon: Icons.photo_camera_outlined,
                 title: 'Capture Signs ',
                 label:
@@ -65,19 +67,26 @@ class MobileScreen extends StatelessWidget {
               ),
               SizedBox(height: size.height * 0.02),
               CustomCard(
+                width: size.width * .85,
+                height: size.height * .2,
                 icon: Icons.filter_list,
                 title: 'Text Translation ',
                 label: 'Convert signs to readable text \n instantly ',
               ),
               SizedBox(height: size.height * 0.02),
               CustomCard(
+                width: size.width * .85,
+                height: size.height * .2,
                 icon: Icons.volume_up,
                 title: 'Voice Output ',
                 label:
                     'Listen to spoken translations for \n better communication ',
               ),
               SizedBox(height: size.height * 0.02),
-              CustomContainerWorks(),
+              CustomContainerWorks(
+                width: size.width*0.83,
+height: size.height*0.33,
+              ),
               SizedBox(height: size.height * 0.02),
               CustomCantainer(
                 containerColor: AppColors.primaryColor,

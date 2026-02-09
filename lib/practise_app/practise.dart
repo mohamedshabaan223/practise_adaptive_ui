@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:task_adaptive_ui/screens/mobile_screen.dart';
+import 'package:task_adaptive_ui/screens/web_screen.dart';
 
 class Practise extends StatelessWidget {
   const Practise({super.key});
